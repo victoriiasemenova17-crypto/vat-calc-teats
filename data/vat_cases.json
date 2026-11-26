@@ -1,0 +1,32 @@
+[
+  {
+    "vat_rate": "20",
+    "net_price": "100",
+    "expected_gross": "120",
+    "expected_tax": "20"
+  },
+  {
+    "vat_rate": "10",
+    "net_price": "500",
+    "expected_gross": "550",
+    "expected_tax": "50"
+  },
+  {
+    "vat_rate": "18",
+    "net_price": "250",
+    "expected_gross": "295",
+    "expected_tax": "45"
+  },
+  {
+    "vat_rate": "5",
+    "net_price": "1000",
+    "expected_gross": "1050",
+    "expected_tax": "50"
+  },
+  {
+    "vat_rate": "15",
+    "net_price": "80",
+    "expected_gross": "92",
+    "expected_tax": "12"
+  }
+]
